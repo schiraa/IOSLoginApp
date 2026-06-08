@@ -1,0 +1,71 @@
+# =========================
+# Xcode
+# =========================
+
+## User-specific data
+xcuserdata/
+*.xcuserstate
+*.xccheckout
+*.moved-aside
+*.hmap
+
+## Derived data
+DerivedData/
+
+## Build products
+build/
+Build/
+
+## Archives
+*.xcarchive
+*.xcresult
+*.ipa
+*.dSYM
+*.dSYM.zip
+
+# =========================
+# Swift Package Manager
+# =========================
+
+.build/
+.swiftpm/
+
+# Keep Package.resolved for apps
+# (do NOT ignore it)
+
+# =========================
+# CocoaPods
+# =========================
+
+Pods/
+
+# Keep Podfile.lock for apps
+# (do NOT ignore it)
+
+# =========================
+# Carthage
+# =========================
+
+Carthage/Build/
+
+# =========================
+# Fastlane
+# =========================
+
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/
+fastlane/test_output/
+
+# =========================
+# macOS
+# =========================
+
+.DS_Store
+
+# =========================
+# Logs
+# =========================
+
+*.log
+
